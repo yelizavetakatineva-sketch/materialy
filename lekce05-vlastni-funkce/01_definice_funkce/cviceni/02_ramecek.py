@@ -7,4 +7,13 @@
 # Můžeš v ní použít oddelovac() z prvního úkolu – zkopíruj si jeho
 # definici sem nahoru, soubory se navzájem nevidí.
 
+def oddelovac():
+    print("*" * 30)
 
+def ramecek(text):
+    oddelovac()
+    print(text)
+    oddelovac()
+
+ramecek("Liza ma rada kafe")
+ramecek("Nejradeji flatwhite")

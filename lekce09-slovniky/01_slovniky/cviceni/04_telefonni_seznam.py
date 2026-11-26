@@ -20,3 +20,25 @@
 #      Eva: 777 555 666
 
 telefony = {"Anna": "602 111 222", "Petra": "731 333 444"}
+
+while True:
+    jmeno = input("Jméno: ").strip().lower()
+    if jmeno == "konec":
+        break
+    if jmeno == "":
+        continue
+
+    jmeno = jmeno.title()
+    if jmeno in telefony:
+        print(telefony[jmeno])
+    else:
+        telefony[jmeno] = input("Číslo: ").strip()
+
+for jmeno, cislo in telefony.items():
+    print(f"{jmeno}: {cislo}")
+
+    
+ 
+
+
+

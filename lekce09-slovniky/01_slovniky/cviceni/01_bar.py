@@ -13,3 +13,12 @@
 #      Položek: 4
 
 cenik = {"pivo": 45, "víno": 60, "džus": 35, "voda": 20}
+print(f"Voda stoji {cenik['voda']} Kč.")
+      
+cenik ["cola"] = 40
+cenik ["pivo"] = cenik ["pivo"] + 5
+cenik.pop("voda")
+
+print(cenik)
+print(f"Položek: {len(cenik)}")
+
