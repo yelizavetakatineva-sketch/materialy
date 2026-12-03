@@ -5,4 +5,11 @@
 #    Zeptej se uživatele na věk a podle výsledku vypiš
 #    "Můžeš dál." nebo "Ještě ne.".
 
+def je_plnoleta(vek):
+    return vek >=18 
 
+vek = int(input("Kolik je ti let?"))
+if vek >= 18:
+    print("Můžeš dál.")
+else:
+    print("Ještě ne.")
